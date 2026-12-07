@@ -6,8 +6,8 @@
 
 ```bash
 sudo apt-get install -y git iverilog python3 python3-sympy
-git clone https://github.com/Xylon221/ntt-polymul-final.git
-cd ntt-polymul-final
+git clone https://github.com/Xylon221/ntt_poly_mul.git
+cd ntt_poly_mul
 python3 rtl/scripts/run_final_rns.py
 python3 rtl/scripts/run_final_rns.py --full
 ```
