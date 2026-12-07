@@ -1,0 +1,16 @@
+************************************
+Report : units
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:48:12 2026
+
+************************************
+Units
+------------------------------------
+Time_unit            : 1.0e-09 Second(ns)
+Capacitive_load_unit : 1.0e-12 Farad(pF)
+Resistance_unit      : 1000 Ohm(kOhm)
+Voltage_unit         : 1 Volt
+Power_unit           : N/A
+Current_unit         : 1.0e-03 Amp(mA)
+1

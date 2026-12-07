@@ -1,0 +1,52 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:30 2026
+****************************************
+
+
+Library(s) Used:
+
+    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic (File: /home/host/ntt_r24_dc/lib/scc40nll_vhsc40_rvt_ss_v1p08_125c_basic.db)
+
+
+Operating Conditions: ss_v1p08_125c   Library: scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 1.08 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1uW
+
+
+  Cell Internal Power  =  25.7329 mW   (97%)
+  Net Switching Power  = 836.1376 uW    (3%)
+                         ---------
+Total Dynamic Power    =  26.5691 mW  (100%)
+
+Cell Leakage Power     = 244.2562 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.0000            0.0000            0.0000            0.0000  (   0.00%)
+register          24.9677        6.0714e-02           84.5457           25.1133  (  93.66%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.7657            0.7754          159.7105            1.7008  (   6.34%)
+--------------------------------------------------------------------------------------------------
+Total             25.7333 mW         0.8361 mW       244.2561 uW        26.8141 mW
+1

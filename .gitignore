@@ -1,0 +1,17 @@
+/build/
+/runs/
+/rtl/sim/
+/rtl/reports/
+.Xil/
+__pycache__/
+*.pyc
+*.jou
+*.log
+*.vvp
+*.vcd
+*.dcp
+*.bit
+*.ddc
+*.svf
+*.db
+*.lib

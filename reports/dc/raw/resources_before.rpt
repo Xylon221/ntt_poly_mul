@@ -1,0 +1,104 @@
+ 
+****************************************
+Report : resources
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:48:12 2026
+****************************************
+
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_1
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_4
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_3
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_5
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : mont_butterfly_shared_WIDTH64
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_0
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_1
+****************************************
+
+No implementations to report
+
+Resource sharing reports are created during the compile command,
+so the design must be compiled before resource sharing can be reported.
+ 
+****************************************
+Design : wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_0
+****************************************
+
+No implementations to report
+1

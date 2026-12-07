@@ -1,0 +1,20 @@
+{
+  "top": "rns_polymul_top",
+  "tool": "Vivado 2019.2",
+  "mode": "out_of_context_synthesis",
+  "part": "xc7k325tffg900-2",
+  "clock_ns": 5,
+  "n": 8192,
+  "width": 64,
+  "num_primes": 3,
+  "share_tfg_mm": true,
+  "estimated_setup_wns_ns": 0.575,
+  "resources": {
+    "lut": 8955,
+    "ff": 14664,
+    "bram36_tiles": 224,
+    "dsp48": 42
+  },
+  "critical_warnings": 0,
+  "errors": 0
+}

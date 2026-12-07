@@ -1,0 +1,28 @@
+{
+  "top_integration": "mont_ntt_top_tfg_r24",
+  "dc_synthesis_top": "mont_ntt_top_tfg_r24_logic",
+  "parameter_overrides": {},
+  "defaults": {
+    "N": 8192,
+    "WIDTH": 64,
+    "LOGN": 13
+  },
+  "coefficient_ram": {
+    "words": 16384,
+    "width": 64,
+    "bits": 1048576,
+    "implementation": "intentional black box; no storage cells synthesized",
+    "read_output_register": "inside RAM boundary; excluded from logic area",
+    "latency": "enabled one-cycle read; read-before-write; output holds when disabled"
+  },
+  "clock_period_ns": 5,
+  "process_corner": "SS_1.08V_125C",
+  "ram_and_external_input_delay_ns": 0.5,
+  "ram_and_external_output_delay_ns": 0.5,
+  "output_load_pf": 0.02,
+  "compile_command": "compile_ultra -no_autoungroup",
+  "max_cores": 4,
+  "timing_scope": "logic block under assumed memory interface budgets; actual SRAM timing not supplied",
+  "area_scope": "compute/control logic and small control/twiddle registers; excludes coefficient RAM",
+  "original_rtl": "retained unchanged; synthesis view externalizes coefficient memory only"
+}

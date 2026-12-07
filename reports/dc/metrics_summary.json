@@ -1,0 +1,67 @@
+{
+  "workload": "complete single-modulus negacyclic polynomial multiplication, accepted start to done",
+  "integration_top": "mont_ntt_top_tfg_r24",
+  "dc_top": "mont_ntt_top_tfg_r24_logic",
+  "N": 8192,
+  "data_width_bits": 64,
+  "modulus": 1152921504606830593,
+  "modulus_bits": 60,
+  "seed": 20261125,
+  "parameter_overrides": {},
+  "process": "SMIC40 RVT SS 1.08V 125C",
+  "clock_mhz": 200.0,
+  "elapsed_cycles": 4188843,
+  "inclusive_counter_cycles": 4188844,
+  "latency_us": 20944.215,
+  "phase_cycles": {
+    "init": 2,
+    "twist_a": 180223,
+    "twist_b": 180224,
+    "fwd_a": 1029462,
+    "fwd_b": 1029462,
+    "pointwise": 180224,
+    "inverse": 1409022,
+    "post": 180224
+  },
+  "output_throughput_64bit_mbps": 25.032592532114478,
+  "output_effective_modulus_throughput_mbps": 23.46805549885732,
+  "input_64bit_throughput_mbps": 50.065185064228956,
+  "logic_average_power_mw_rtl_saif": 26.3348,
+  "logic_energy_per_operation_uj": 551.561713182,
+  "logic_energy_nj_per_64bit_output_bit": 1.052020479549408,
+  "logic_energy_nj_per_effective_output_bit": 1.1221551781860353,
+  "fixed_netlist_setup_limit_mhz": 200.003967364,
+  "frequency_limit_method": "18-step bisection of period on unchanged DDC; original memory IO budgets/uncertainty retained; not resynthesis/physical signoff",
+  "gate_equivalents": 270273.3344966583,
+  "ge_reference_cell": "NAND2V1_12TR40",
+  "ge_reference_cell_area_library_units": 0.9576,
+  "standard_cell_count": 92090,
+  "logic_cell_area_library_units": 258813.745114,
+  "physical_area_unit_verified": false,
+  "area_if_unit_is_um2": {
+    "um2": 258813.745114,
+    "mm2": 0.258813745114
+  },
+  "functional_checks": {
+    "original_rtl": true,
+    "externalized_logic_plus_ram_model": true,
+    "checked_output_coefficients_per_run": 8192,
+    "errors": 0,
+    "scope": "one Q=60bit modulus and random seed; no claim of all-modulus or gate-level functional verification"
+  },
+  "saif_duration_ns": 20944215.0,
+  "activity_coverage": {
+    "ports_direct_percent": 100.0,
+    "sequential_direct_percent": 10.23,
+    "sequential_propagated_percent": 89.77,
+    "unmatched_rtl_objects_reported": 4848
+  },
+  "limitations": [
+    "coefficient RAM and read-output register excluded from gate area/power",
+    "actual clock-tree power and routed parasitics excluded",
+    "RTL-SAIF guided statistical power, not gate-level or silicon power measurement",
+    "original netlist retains 12 max-transition violating nets",
+    "kernel interval excludes host configuration, operand loading and result readback",
+    "library does not explicitly declare physical area units; no matching LEF/manual available locally"
+  ]
+}

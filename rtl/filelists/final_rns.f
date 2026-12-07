@@ -1,0 +1,9 @@
+rtl/src/core/mont_butterfly.v
+rtl/src/core/mont_butterfly_shared.v
+rtl/src/core/mont_mult.v
+rtl/src/core/mont_twiddle_gen.v
+rtl/src/core/mont_twiddle_gen_shared.v
+rtl/src/core/stored_twiddle_provider.v
+rtl/src/core/wide_mult_pipe.v
+rtl/src/ntt/mont_ntt_top_tfg_r24.v
+rtl/src/top/rns_polymul_top.v

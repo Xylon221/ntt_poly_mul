@@ -1,0 +1,5 @@
+* text=auto eol=lf
+reports/** -text whitespace=-blank-at-eol,-blank-at-eof,-space-before-tab
+rtl/src/core/*.v -text
+rtl/src/ntt/*.v -text
+rtl/synth/dc/blackbox_rtl/*.v -text

@@ -1,0 +1,57 @@
+ 
+****************************************
+Report : area
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:21 2026
+****************************************
+
+Library(s) Used:
+
+    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic (File: /home/host/ntt_r24_dc/lib/scc40nll_vhsc40_rvt_ss_v1p08_125c_basic.db)
+
+Number of ports:                         4279
+Number of nets:                        108882
+Number of cells:                        92100
+Number of combinational cells:          73355
+Number of sequential cells:             18735
+Number of macros/black boxes:               0
+Number of buf/inv:                       6668
+Number of references:                     105
+
+Combinational area:             157782.157178
+Buf/Inv area:                     4471.034516
+Noncombinational area:          101031.587936
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                258813.745114
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area              Local cell area
+                                  --------------------  -------------------------------- 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-    Black-
+                                  Total        Total    national     national     boxes   Design
+--------------------------------  -----------  -------  -----------  -----------  ------  ------------------------------------------------
+mont_ntt_top_tfg_r24_logic        258813.7451    100.0   15811.5719   18034.1620  0.0000  mont_ntt_top_tfg_r24_logic
+g_dedicated_online_twiddle_u_tw   101219.2782     39.1     244.8264    1440.2304  0.0000  mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1
+g_dedicated_online_twiddle_u_tw/u_mm
+                                   99534.2214     38.5    1227.0048   13196.6852  0.0000  mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_0
+g_dedicated_online_twiddle_u_tw/u_mm/u_mul_m
+                                   16473.9122      6.4   12760.9777    3712.9345  0.0000  wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_1
+g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t
+                                   34150.8892     13.2   26693.4194    7457.4698  0.0000  wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2
+g_dedicated_online_twiddle_u_tw/u_mm/u_mul_u
+                                   34485.7300     13.3   27030.8138    7454.9162  0.0000  wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_0
+g_shared_mm_u_shared_mm            99757.0230     38.5    1215.8328   13196.6852  0.0000  mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_1
+g_shared_mm_u_shared_mm/u_mul_m    16384.2170      6.3   12675.4321    3708.7849  0.0000  wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_4
+g_shared_mm_u_shared_mm/u_mul_t    34398.2692     13.3   26942.0762    7456.1930  0.0000  wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_5
+g_shared_mm_u_shared_mm/u_mul_u    34562.0188     13.4   27107.1026    7454.9162  0.0000  wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_3
+u_bf                               23991.7100      9.3    6073.0993   17918.6107  0.0000  mont_butterfly_shared_WIDTH64
+--------------------------------  -----------  -------  -----------  -----------  ------  ------------------------------------------------
+Total                                                   157782.1572  101031.5879  0.0000
+
+1

@@ -1,0 +1,2 @@
+sequential_cells=18735
+level_sensitive_cells=0

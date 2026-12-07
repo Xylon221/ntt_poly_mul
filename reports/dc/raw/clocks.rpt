@@ -1,0 +1,20 @@
+ 
+****************************************
+Report : clocks
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:24 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+core_clk         5.00   {0 2.5}                       {clk}
+--------------------------------------------------------------------------------
+1

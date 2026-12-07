@@ -1,0 +1,39 @@
+{
+  "source": "/home/xylon/SNN_MNIST",
+  "top": "mont_ntt_top_tfg_r24",
+  "parameter_overrides": {},
+  "files": {
+    "rtl/src/core/wide_mult_pipe.v": {
+      "bytes": 4405,
+      "sha256": "6b9df37bd4788ff9b294c2c712d8642df2b86de29eb42b8cdfe2098bd3a77e88"
+    },
+    "rtl/src/core/mont_mult.v": {
+      "bytes": 5039,
+      "sha256": "2659c210f3533de31f1560491aee190d1f57069737f10737a6a94dc07089c537"
+    },
+    "rtl/src/core/mont_butterfly.v": {
+      "bytes": 6760,
+      "sha256": "bbd6f9c507709850dd6bfef2f1ffaa6ca59d1d3b188422f553cd1f95474dbcb1"
+    },
+    "rtl/src/core/mont_butterfly_shared.v": {
+      "bytes": 3496,
+      "sha256": "50ea1e4460d887d203b1b6b0e464638db3b283c1231b057f24cd36ca906fa775"
+    },
+    "rtl/src/core/mont_twiddle_gen.v": {
+      "bytes": 4804,
+      "sha256": "2179c74088aee0a46e4c0553dc844abf11735fbad85b165c1e14c677ba94f0b5"
+    },
+    "rtl/src/core/mont_twiddle_gen_shared.v": {
+      "bytes": 1806,
+      "sha256": "c9dc739b068218018a8b587883d9615fd24cef45ff05b4a42d80fa76b05b2dfb"
+    },
+    "rtl/src/core/stored_twiddle_provider.v": {
+      "bytes": 2350,
+      "sha256": "57a19d15c3e65b175798e32cbdcbe472ba996d3271a4ec2f671c75fa13241e62"
+    },
+    "rtl/src/ntt/mont_ntt_top_tfg_r24.v": {
+      "bytes": 41854,
+      "sha256": "dcb3883c3010fba84a53975c5219dea71c72c412b8be2145c131573fd001d134"
+    }
+  }
+}

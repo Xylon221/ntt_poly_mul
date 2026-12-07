@@ -1,0 +1,10 @@
+{
+  "blackbox_rtl/integration_wrapper.v": "4684a9b1fc2910538c71a1eccb2829973244095bb57a32102925886d04a9c14f",
+  "blackbox_rtl/mont_ntt_top_tfg_r24_logic.v": "2fba069dc850fdcb237fdad6cfa91064e18500b4f03adc74878b0eb92d7c966d",
+  "blackbox_rtl/ram_blackbox_stub.v": "50ddb5a91b9b071a9f69f3e095c1e02df1b79e0727d89c5d930d123c120bb5d1",
+  "scripts/synthesize_blackbox_logic.tcl": "12715ad4a6821dd92fc47b892de28efb87dadd1f9b6b497294108c8fb1f2ae36",
+  "constraints/ntt_logic_200mhz.sdc": "80164c83f857b04d06cb9b546eb07c3e57fe2c997f4994fbb9bd6ddad7e05492",
+  "run_blackbox_synthesis.sh": "dae3f8b6319b7dc3e584ddb13f1ef17a24744313e2f53100f0ccea554a75aee0",
+  "blackbox_synthesis_config.json": "58c2a01d0e4dc607fe05979999bcf8cb919822288ca653a41ef9bc79f3a97e39",
+  "blackbox_memory_view.diff": "6bec1106c55b4443ece8a7bd599389fc00b53ec0172b7fff38577b2b80384ff1"
+}

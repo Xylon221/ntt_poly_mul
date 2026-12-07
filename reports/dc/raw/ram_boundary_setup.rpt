@@ -1,0 +1,1276 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 20
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:31 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: ss_v1p08_125c   Library: scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+Wire Load Model Mode: top
+
+  Startpoint: ram_rdata[23]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[23]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[23] (in)                     0.0000     0.5000 r
+  U10101/ZN (CLKINV0_12TR40)             0.0893     0.5893 f
+  U10349/ZN (NOR2CV0_12TR40)             0.4703     1.0595 r
+  host_rdata[23] (out)                   0.0000     1.0595 r
+  data arrival time                                 1.0595
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0595
+  -----------------------------------------------------------
+  slack (MET)                                       3.3405
+
+
+  Startpoint: ram_rdata[17]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[17]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[17] (in)                     0.0000     0.5000 r
+  U10102/ZN (CLKINV0_12TR40)             0.0893     0.5893 f
+  U10339/ZN (NOR2CV0_12TR40)             0.4703     1.0595 r
+  host_rdata[17] (out)                   0.0000     1.0595 r
+  data arrival time                                 1.0595
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0595
+  -----------------------------------------------------------
+  slack (MET)                                       3.3405
+
+
+  Startpoint: ram_rdata[13]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[13]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[13] (in)                     0.0000     0.5000 r
+  U10103/ZN (CLKINV0_12TR40)             0.0893     0.5893 f
+  U10332/ZN (NOR2CV0_12TR40)             0.4703     1.0595 r
+  host_rdata[13] (out)                   0.0000     1.0595 r
+  data arrival time                                 1.0595
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0595
+  -----------------------------------------------------------
+  slack (MET)                                       3.3405
+
+
+  Startpoint: ram_rdata[11]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[11]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[11] (in)                     0.0000     0.5000 r
+  U10178/ZN (CLKINV0_12TR40)             0.0893     0.5893 f
+  U10329/ZN (NOR2CV0_12TR40)             0.4703     1.0595 r
+  host_rdata[11] (out)                   0.0000     1.0595 r
+  data arrival time                                 1.0595
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0595
+  -----------------------------------------------------------
+  slack (MET)                                       3.3405
+
+
+  Startpoint: ram_rdata[4]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[4]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[4] (in)                      0.0000     0.5000 r
+  U10105/ZN (CLKINV0_12TR40)             0.0893     0.5893 f
+  U10280/ZN (NOR2CV0_12TR40)             0.4703     1.0595 r
+  host_rdata[4] (out)                    0.0000     1.0595 r
+  data arrival time                                 1.0595
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0595
+  -----------------------------------------------------------
+  slack (MET)                                       3.3405
+
+
+  Startpoint: ram_rdata[63]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[63]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[63] (in)                     0.0000     0.5000 r
+  U10381/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10382/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[63] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[62]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[62]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[62] (in)                     0.0000     0.5000 r
+  U10323/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10324/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[62] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[61]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[61]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[61] (in)                     0.0000     0.5000 r
+  U10274/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10275/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[61] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[60]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[60]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[60] (in)                     0.0000     0.5000 r
+  U10293/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10294/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[60] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[59]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[59]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[59] (in)                     0.0000     0.5000 r
+  U10301/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10302/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[59] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[58]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[58]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[58] (in)                     0.0000     0.5000 r
+  U10289/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10290/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[58] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[57]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[57]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[57] (in)                     0.0000     0.5000 r
+  U10371/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10372/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[57] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[56]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[56]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[56] (in)                     0.0000     0.5000 r
+  U10181/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10273/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[56] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[55]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[55]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[55] (in)                     0.0000     0.5000 r
+  U10373/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10374/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[55] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[54]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[54]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[54] (in)                     0.0000     0.5000 r
+  U10310/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10311/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[54] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[53]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[53]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[53] (in)                     0.0000     0.5000 r
+  U10319/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10320/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[53] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[52]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[52]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[52] (in)                     0.0000     0.5000 r
+  U10283/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10284/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[52] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[51]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[51]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[51] (in)                     0.0000     0.5000 r
+  U10318/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10185/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[51] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[50]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[50]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[50] (in)                     0.0000     0.5000 r
+  U10312/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10313/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[50] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+  Startpoint: ram_rdata[49]
+              (input port clocked by core_clk)
+  Endpoint: host_rdata[49]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.5000     0.5000 r
+  ram_rdata[49] (in)                     0.0000     0.5000 r
+  U10276/ZN (CLKINV0_12TR40)             0.0807     0.5807 f
+  U10277/ZN (NOR2CV0_12TR40)             0.4659     1.0466 r
+  host_rdata[49] (out)                   0.0000     1.0466 r
+  data arrival time                                 1.0466
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.0466
+  -----------------------------------------------------------
+  slack (MET)                                       3.3534
+
+
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 20
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:31 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: ss_v1p08_125c   Library: scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+Wire Load Model Mode: top
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[13]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10249/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[13] (out)                    0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[12]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10265/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[12] (out)                    0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[11]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10245/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[11] (out)                    0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[10]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10251/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[10] (out)                    0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[9]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10243/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[9] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[8]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10257/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[8] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[7]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10261/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[7] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[6]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10253/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[6] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[5]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10255/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[5] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[4]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10259/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[4] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[3]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10263/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[3] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[2]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10241/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[2] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[1]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10247/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[1] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[0]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.4806     0.4806 r
+  U10029/ZN (NOR2CV1_12TR40)             0.1568     0.6374 f
+  U10020/ZN (INV0_12TR40)                0.0887     0.7261 r
+  U9904/ZN (NOR2CV4_12TR40)              0.2260     0.9521 f
+  U10198/ZN (INV2_12TR40)                0.5732     1.5253 r
+  U10239/Z (AO1B2V0_12TR40)              0.4107     1.9360 r
+  ram_raddr[0] (out)                     0.0000     1.9360 r
+  data arrival time                                 1.9360
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.9360
+  -----------------------------------------------------------
+  slack (MET)                                       2.4640
+
+
+  Startpoint: state_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_raddr[14]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_2_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_2_/Q (DQV0_12TR40)           0.3623     0.3623 f
+  U10029/ZN (NOR2CV1_12TR40)             0.1341     0.4964 r
+  U10020/ZN (INV0_12TR40)                0.0663     0.5628 f
+  U9904/ZN (NOR2CV4_12TR40)              0.4140     0.9767 r
+  U10248/ZN (NAND2CV0_12TR40)            0.1210     1.0977 f
+  U10131/ZN (CLKINV0_12TR40)             0.0838     1.1816 r
+  U10267/ZN (NAND2CV0_12TR40)            0.0561     1.2377 f
+  U10268/ZN (OAI21V0_12TR40)             0.3920     1.6297 r
+  ram_raddr[14] (out)                    0.0000     1.6297 r
+  data arrival time                                 1.6297
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.6297
+  -----------------------------------------------------------
+  slack (MET)                                       2.7703
+
+
+  Startpoint: state_reg_0_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_re (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  state_reg_0_/CK (DQV0_12TR40)          0.0000 #   0.0000 r
+  state_reg_0_/Q (DQV0_12TR40)           0.4524     0.4524 r
+  U10025/ZN (CLKINV0_12TR40)             0.1640     0.6165 f
+  U9721/ZN (NOR2CV0_12TR40)              0.1311     0.7475 r
+  U10208/ZN (CLKINV0_12TR40)             0.0810     0.8286 f
+  U10209/ZN (NOR2CV0_12TR40)             0.1179     0.9465 r
+  U12385/ZN (NOR2BV0_12TR40)             0.1530     1.0996 r
+  U17136/ZN (AOI211V0_12TR40)            0.0660     1.1656 f
+  U17137/ZN (OAI31V1_12TR40)             0.4553     1.6209 r
+  ram_re (out)                           0.0000     1.6209 r
+  data arrival time                                 1.6209
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -1.6209
+  -----------------------------------------------------------
+  slack (MET)                                       2.7791
+
+
+  Startpoint: mem_waddr_reg_6_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_waddr[6]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  mem_waddr_reg_6_/CK (DQV0_12TR40)      0.0000 #   0.0000 r
+  mem_waddr_reg_6_/Q (DQV0_12TR40)       0.4227     0.4227 r
+  ram_waddr[6] (out)                     0.0000     0.4227 r
+  data arrival time                                 0.4227
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -0.4227
+  -----------------------------------------------------------
+  slack (MET)                                       3.9773
+
+
+  Startpoint: mem_waddr_reg_14_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_waddr[14]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  mem_waddr_reg_14_/CK (DQV0_12TR40)     0.0000 #   0.0000 r
+  mem_waddr_reg_14_/Q (DQV0_12TR40)      0.4222     0.4222 r
+  ram_waddr[14] (out)                    0.0000     0.4222 r
+  data arrival time                                 0.4222
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -0.4222
+  -----------------------------------------------------------
+  slack (MET)                                       3.9778
+
+
+  Startpoint: mem_waddr_reg_13_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_waddr[13]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  mem_waddr_reg_13_/CK (DQV0_12TR40)     0.0000 #   0.0000 r
+  mem_waddr_reg_13_/Q (DQV0_12TR40)      0.4222     0.4222 r
+  ram_waddr[13] (out)                    0.0000     0.4222 r
+  data arrival time                                 0.4222
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -0.4222
+  -----------------------------------------------------------
+  slack (MET)                                       3.9778
+
+
+  Startpoint: mem_waddr_reg_0_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: ram_waddr[0]
+            (output port clocked by core_clk)
+  Path Group: core_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock core_clk (rise edge)             0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  mem_waddr_reg_0_/CK (DQV0_12TR40)      0.0000 #   0.0000 r
+  mem_waddr_reg_0_/Q (DQV0_12TR40)       0.4222     0.4222 r
+  ram_waddr[0] (out)                     0.0000     0.4222 r
+  data arrival time                                 0.4222
+
+  clock core_clk (rise edge)             5.0000     5.0000
+  clock network delay (ideal)            0.0000     5.0000
+  clock uncertainty                     -0.1000     4.9000
+  output external delay                 -0.5000     4.4000
+  data required time                                4.4000
+  -----------------------------------------------------------
+  data required time                                4.4000
+  data arrival time                                -0.4222
+  -----------------------------------------------------------
+  slack (MET)                                       3.9778
+
+
+1

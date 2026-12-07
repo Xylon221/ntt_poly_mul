@@ -1,0 +1,1 @@
+INDEPENDENT_REFERENCE_PASS: 3 random N=8 naive-convolution checks; all 8192 expected coefficients match repository model.

@@ -1,0 +1,60 @@
+{
+  "run": "D:\\codex\\2026-11-25\\f-ic-lab\\outputs\\ntt_r24_results\\20261125_214805_ram_blackbox_logic_200m_14159",
+  "logic_top": "mont_ntt_top_tfg_r24_logic",
+  "integration_top": "mont_ntt_top_tfg_r24",
+  "parameter_overrides": {},
+  "clock_period_ns": 5.0,
+  "coefficient_ram_bits_excluded": 1048576,
+  "coefficient_ram_read_output_register": "inside blackbox, excluded from logic area",
+  "logic_cell_area_library_units": 258813.745114,
+  "logic_cells": 92100,
+  "logic_sequential_cells": 18735,
+  "logic_macros_or_black_boxes": 0,
+  "logic_register_count": 18735,
+  "logic_latch_count": 0,
+  "setup": {
+    "status": "MET",
+    "ns": 0.0001
+  },
+  "hold": {
+    "status": "MET",
+    "ns": 0.1219
+  },
+  "clock_lines": [
+    "create_clock [get_ports clk]  -name core_clk  -period 5  -waveform {0 2.5}"
+  ],
+  "console_errors": [],
+  "behavioral_procedures_in_mapped_logic": 0,
+  "intentional_blackboxes_in_integration": 1,
+  "timing_scope": "Logic only; RAM output arrival 0.5 ns and RAM input setup budget 0.5 ns; no actual macro timing",
+  "parasitics": "Pre-layout; no routed parasitics",
+  "compile_command": "compile_ultra -no_autoungroup",
+  "combined_netlist": "D:\\codex\\2026-11-25\\f-ic-lab\\outputs\\ntt_r24_results\\20261125_214805_ram_blackbox_logic_200m_14159\\netlist\\mont_ntt_top_tfg_r24_mapped_with_ram_blackbox.v",
+  "combined_netlist_sha256": "cb9ee58ee2a74936d1b6442753ea2e3f4fbc9354d18d189bc10a030872c27f71",
+  "validation_problems": [],
+  "logic_leaf_cells": 92090,
+  "hierarchical_cells": 10,
+  "design_rule_violating_nets": 12,
+  "max_transition_violating_nets": 12,
+  "max_capacitance_violating_nets": 0,
+  "worst_reported_transition_slack_ns": -0.02,
+  "remote_output_hashes_verified": 21,
+  "integration_syntax_check": "Icarus -i -g2012 -tnull passed; unresolved library primitives permitted; not functional simulation",
+  "zero_max_leakage_power_goal_reported": true,
+  "user_confirmed_workload_scope": "single-modulus polynomial multiplication using NTT",
+  "rtl_operation_flow": [
+    "preprocess A and B",
+    "forward NTT of A",
+    "forward NTT of B",
+    "pointwise Montgomery multiplication",
+    "inverse NTT",
+    "normalization and postprocessing",
+    "store output polynomial"
+  ],
+  "outer_rns_and_ckks_wrappers_included": false,
+  "scope_naming_corrected_without_resynthesis": true,
+  "supplemental_metrics": "supplemental_metrics/metrics_summary.json",
+  "complete_polymul_rtl_test_passed": true,
+  "tested_modulus": 1152921504606830593,
+  "tested_seed": 20261125
+}

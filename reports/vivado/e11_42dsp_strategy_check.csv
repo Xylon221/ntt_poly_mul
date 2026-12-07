@@ -1,0 +1,4 @@
+place_strategy,wns_ns,meets_200mhz,fmax_est_mhz,slice_luts,slice_regs,bram36,dsp48
+Explore,0.132,True,205.42,5405,7020,32,42
+ExtraTimingOpt,0.127,True,205.21,5421,7020,32,42
+EarlyBlockPlacement,0.006,True,200.24,5410,7020,32,42

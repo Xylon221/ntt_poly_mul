@@ -1,0 +1,1830 @@
+ 
+****************************************
+Report : reference
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:24 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200      59    301.324809  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000      24     76.607998  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+AND4V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      34     65.116800  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      66    105.335997  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       4      7.660800  
+AO21V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     182    406.660806  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       7     15.640800  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      92    205.564803  
+AO22V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       7     26.812800  
+AO31V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AO32V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+AO222V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       2      6.384000  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      63    100.547997  
+AOAI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       9     14.364000  
+AOI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       2      3.830400  
+AOI21BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     103    131.510404  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400    2226   4973.774476  
+AOI22BBV1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      38     84.907201  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    3043   4856.627867  
+AOI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      32     51.071999  
+AOI31V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI32V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      47     75.011998  
+AOI211V2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI221V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       8      7.660800  
+BUFV3RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+BUFV6RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+BUFV10RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+BUFV12RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.511200       1      3.511200  
+BUFV24_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       1      5.745600  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      10      9.576000  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     974    621.801618  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      24     15.321600  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000    3743  17921.484400  n
+DQV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000       2      9.576000  n
+DRNQV0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800      17    103.101596  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      10      6.384000  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400       9      5.745600  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+INV8SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+INV12SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+INV32SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      21     46.922401  
+NAND2BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     505    483.587999  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+NAND2XBV1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NAND3BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      46     58.732802  
+NAND3CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+NAND3XXBV0_12TR40  scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+NAND4BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+NAND4CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     191    304.835992  
+NAND4CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NAND4XXXBV0_12TR40 scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       3      5.745600  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       8     10.214400  
+NOR2BV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     161    154.173600  
+NOR2CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      12     11.491200  
+NOR2CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      27     25.855200  
+NOR2CV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      19     30.323999  
+NOR2CV8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+NOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       6      5.745600  
+NOR2XBV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+NOR2XBV3_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+NOR3BBV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       5      7.980000  
+NOR3BV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+NOR3BV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NOR3CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      14     17.875201  
+NOR3CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       4      5.107200  
+NOR3CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+NOR3CV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+NOR4BBV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      26     49.795200  
+NOR4BV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      14     26.812800  
+NOR4CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      13     20.747999  
+NOR4CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OA22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       3      6.703200  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       8     15.321600  
+OAI21BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     485    619.248018  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      51    113.954402  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     225    359.099990  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      76    121.295997  
+OAI31V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       5      9.576000  
+OAI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     580    925.679975  
+OAI222V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      23     36.707999  
+OAOI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      17     21.705601  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       2      5.107200  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       5     11.172000  
+mont_butterfly_shared_WIDTH64 23991.710014       1  23991.710014  h, n
+mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_1
+                              99757.022980       1  99757.022980  h, n
+mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1
+                              101219.278179
+                                                 1  101219.278179 h, n
+-----------------------------------------------------------------------------
+Total 105 references                                258813.745114
+
+****************************************
+Design: mont_butterfly_shared_WIDTH64 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200     154    786.508822  r
+AD1V2R_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.660800       1      7.660800  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000       2     12.768000  r
+AD1V2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.341600       1      7.341600  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       4     22.982401  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+AND2V1RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+AND2V4RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+AND2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     124    197.903995  
+AO1B2V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      84    134.063996  
+AO21BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      41     65.435998  
+AO21BV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       8     12.768000  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       4      7.660800  
+AO21V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AO21V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       3      5.745600  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      47    105.016802  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      11     24.578400  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     182    232.377607  
+AOI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      12     15.321600  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      28     35.750401  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       4      8.937600  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      41     91.610401  
+AOI21V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       3      9.576000  
+AOI21V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       2      8.299200  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      34     54.263999  
+AOI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      51     81.395998  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      44     70.223998  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+BUFV16RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000       1      4.788000  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      24     22.982400  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     782    499.228814  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      17     10.852800  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      22     21.067200  
+CLKINV6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       5      6.384000  
+DRNQV0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800    2194  13306.170730  n
+DRNQV8_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.341600       1      7.341600  n
+EDRNQV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000     576   4596.480011  n
+EDRNQV6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  8.618400       1      8.618400  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      54     34.473601  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      26     16.598400  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+INV6SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+INV8SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+INV10SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+INV16_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+NAND2BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600    1122   1074.427197  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      12     11.491200  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      45     43.092000  
+NAND2V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     461    441.453599  
+NOR2CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       6      5.745600  
+NOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+NOR2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+NOR2V8_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     256    326.860809  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      17     21.705601  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      56     71.500802  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      39     87.141601  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     139    177.475205  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600     241    615.417618  
+XNOR2V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+XNOR2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+XNOR2V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       2      8.937600  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     229    511.677608  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+XOR2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+-----------------------------------------------------------------------------
+Total 71 references                                 23991.710014
+
+****************************************
+Design: mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200      18     91.929603  r
+AND2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AO1B2V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      64    102.143997  
+AO21V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      14     17.875201  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      13     29.047200  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      20     44.688001  
+AOI21V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       1      3.192000  
+AOI21V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+BUFV3RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+BUFV4_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       3      3.830400  
+BUFV5RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+BUFV6_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     163    104.059203  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+DRNQV0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800    1904  11547.378792  n
+DRNQV2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800      18    109.166396  n
+EDRNQV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000     193   1540.140004  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400       7      4.468800  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400       9      5.745600  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     280    268.127999  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       5      4.788000  
+NAND4CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      55     52.668000  
+NOR4CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      34     43.411201  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      14     31.281600  
+OAI21V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       1      3.192000  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      54     68.947202  
+OR2V1_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+OR4V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      58    148.108804  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      52    116.188802  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_3
+                              34562.018806       1  34562.018806  h, n
+wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_4
+                              16384.216993       1  16384.216993  h, n
+wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_5
+                              34398.269177       1  34398.269177  h, n
+-----------------------------------------------------------------------------
+Total 44 references                                 99757.022980
+
+****************************************
+Design: wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_3 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200    2178  11123.481917  r
+AD1V2R_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.660800       5     38.304000  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000      43    274.511992  r
+AD1V3C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600      54    310.262412  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600      78    448.156817  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000     179    571.367984  r
+ADH1V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       3     11.491200  r
+ADH1V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       2      8.937600  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      23     29.366401  
+AND2V2RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       3      3.830400  
+AND2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+AND2V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+AND3V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     106    169.175995  
+AO21BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      60    114.912000  
+AO21V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400    1186   2649.998440  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      22     49.156801  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      10     22.344000  
+AO31V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AO33V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       5     12.768000  
+AOA211V1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+AOAI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI2XB1V4_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      93    118.742403  
+AOI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       9     11.491200  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      21     26.812801  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      12     26.812800  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      17     37.984801  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      24     53.625601  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    2010   3207.959912  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      10     15.960000  
+AOI22V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       9     25.855201  
+AOI22V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+AOI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       6     13.406400  
+AOI33V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       6     13.406400  
+AOI33V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       9     37.346400  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      60     95.759997  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      10      9.576000  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      20     19.152000  
+BUFV2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       6      5.745600  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      10     12.768000  
+BUFV4_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+BUFV5RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+CLKAND2V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       8      7.660800  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     745    475.608014  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      21     13.406400  
+CLKINV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+CLKINV6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000    1557   7454.916166  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      38     24.259201  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      35     22.344001  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+INV5_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+INV6SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       4      5.107200  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      38     84.907201  
+MUX2NV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      15     38.304001  
+NAND2BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     161    205.564806  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     874    836.942398  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       6      5.745600  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      13     12.448800  
+NAND2V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       3      3.830400  
+NAND3CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+NAND3CV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       3      3.830400  
+NAND3CV3_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+NAND3CV4_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      60     76.608002  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     464    444.326399  
+NOR2CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      13     12.448800  
+NOR2CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NOR2CV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NOR2XBV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      27     34.473601  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+OA32V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      57    109.166400  
+OAI2XB1V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+OAI2XB1V4_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+OAI2XB1V8_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200       1      5.107200  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     147    187.689605  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       5      6.384000  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      36     45.964801  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      20     44.688001  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      51    113.954402  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1773   2829.707922  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      10     15.960000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200     224    429.004799  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     130    207.479994  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      79    126.083997  
+OAOI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      26     41.495999  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      78     99.590403  
+OR3V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      97    247.699207  
+XNOR3V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      20     82.992001  
+XNOR3V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       2      8.937600  
+XNOR3V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                 10.214400       3     30.643201  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     172    384.316806  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      15     33.516001  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       3      7.660800  
+XOR2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+XOR3V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       6     32.558401  
+-----------------------------------------------------------------------------
+Total 110 references                                34562.018806
+
+****************************************
+Design: wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_4 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200    1181   6031.603372  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000       6     38.303999  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       5     28.728001  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000      80    255.359993  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      13     16.598400  
+AND2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+AND2V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      24     38.303999  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       7     13.406400  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     600   1340.640020  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      61    136.298402  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      28     44.687999  
+AOAI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      28     35.750401  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      18     40.219201  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1046   1669.415954  
+AOI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      18     28.727999  
+AOI22V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       2      5.745600  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       6      9.576000  
+AOI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      11     24.578400  
+AOI33V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      15     33.516001  
+AOI33V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       7     11.172000  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      13     12.448800  
+BUFV2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       3      3.830400  
+BUFV5RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     282    180.028805  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400       5      3.192000  
+CLKINV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000     761   3643.668081  n
+DQV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000       4     19.152000  n
+DQV4_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200       9     45.964801  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      21     13.406400  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      21     13.406400  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+INV5_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      22     49.156801  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     139    133.106400  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+NAND2CV3_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      12     11.491200  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      23     29.366401  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     159    152.258400  
+NOR2CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      16     30.643200  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      59     75.331202  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      10     12.768000  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       5     11.172000  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      18     40.219201  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     882   1407.671961  
+OAI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       5      7.980000  
+OAI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200     149    285.364799  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      26     41.495999  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      63    100.547997  
+OAOI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       7     11.172000  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+XNOR3V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      60    134.064002  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       2      5.107200  
+XOR3V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+-----------------------------------------------------------------------------
+Total 73 references                                 16384.216993
+
+****************************************
+Design: wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_5 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200    2160  11031.552315  r
+AD1V2R_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.660800       6     45.964800  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000      91    580.943984  r
+AD1V2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.341600       1      7.341600  r
+AD1V3C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600      32    183.859207  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600      76    436.665617  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000     174    555.407985  r
+ADH1V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       3     11.491200  r
+ADH1V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       6     26.812800  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      25     31.920001  
+AND2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AND2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AND2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     108    172.367995  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      60    114.912000  
+AO21V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400    1159   2589.669639  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      37     82.672801  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       7     15.640800  
+AO33V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       3      7.660800  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      18     28.727999  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      87    111.081603  
+AOI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      12     15.321600  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      23     29.366401  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      18     40.219201  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      10     22.344000  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      22     49.156801  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    2013   3212.747912  
+AOI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+AOI22V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800      12     34.473601  
+AOI22V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       2      8.299200  
+AOI22V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       3     16.279201  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+AOI31V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       4      8.937600  
+AOI33V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+AOI33V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      14     58.094400  
+AOI33V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000       4     31.920000  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      60     95.759997  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      20     19.152000  
+BUFV2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      10     12.768000  
+BUFV4_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+BUFV5RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+BUFV5_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+BUFV16RQ_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.511200       1      3.511200  
+CLKAND2V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      10      9.576000  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     727    464.116813  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      28     17.875201  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       7      6.703200  
+CLKINV6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       3      3.830400  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000    1547   7407.036165  n
+DQV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000       6     28.728001  n
+DQV4_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200       4     20.428801  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      38     24.259201  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      50     31.920001  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+INV5_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+INV10SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+INV12SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      37     82.672801  
+MUX2NV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      12     30.643201  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     693    663.616798  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       6      5.745600  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+NAND2XBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      60     76.608002  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     462    442.411199  
+NOR2CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      13     12.448800  
+NOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+NOR2V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+NOR2XBV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      20     25.536001  
+NOR2XBV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+OA21BV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OA32V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      57    109.166400  
+OAI2XB1V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       2      3.830400  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     143    182.582405  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       5      6.384000  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      45     57.456002  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       8     17.875200  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       8     17.875200  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      51    113.954402  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1882   3003.671917  
+OAI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       8     12.768000  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      10     15.960000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200     239    457.732799  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     130    207.479994  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      93    148.427996  
+OAOI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+OAOI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      14     22.343999  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      76     97.036803  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      96    245.145607  
+XNOR3V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      20     82.992001  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     177    395.488806  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      16     35.750401  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       4     10.214400  
+XOR2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       2      8.299200  
+-----------------------------------------------------------------------------
+Total 103 references                                34398.269177
+
+****************************************
+Design: mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AO31V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      64    102.143997  
+BUFV4_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400       4      2.553600  
+DRNQV0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800      67    406.341586  n
+EDRNQV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000     101    805.980002  n
+EDRNQV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  8.299200      15    124.488001  n
+EDRNQV6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  8.618400      12    103.420795  n
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NOR2XBV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      64    122.572800  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_0
+                              99534.221398       1  99534.221398  h, n
+-----------------------------------------------------------------------------
+Total 20 references                                 101219.278179
+
+****************************************
+Design: mont_mult_WIDTH64_ENABLE_ACTIVITY_GATING1_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200      17     86.822402  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000       1      6.384000  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AND2V2RD_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      64    102.143997  
+AOI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       6      7.660800  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      14     31.281600  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      21     46.922401  
+AOI21V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       2      6.384000  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+BUFV3RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+BUFV4_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+BUFV6_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       2      3.830400  
+BUFV10_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     159    101.505603  
+CLKINV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+DRNQV0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800    1910  11583.767591  n
+DRNQV2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.064800      12     72.777597  n
+EDRNQV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000     193   1540.140004  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      10      6.384000  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400       8      5.107200  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     281    269.085599  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       5      4.788000  
+NAND2V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NAND4CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      55     52.668000  
+NOR4CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+OAI2XB1V4_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      19     24.259201  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      12     26.812800  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      14     31.281600  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      54     68.947202  
+OR2V1_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+OR4V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      58    148.108804  
+XNOR2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      52    116.188802  
+wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_0
+                              34485.730011       1  34485.730011  h, n
+wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_1
+                              16473.912190       1  16473.912190  h, n
+wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2
+                              34150.889193       1  34150.889193  h, n
+-----------------------------------------------------------------------------
+Total 45 references                                 99534.221398
+
+****************************************
+Design: wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AC1CINV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200    2203  11251.161921  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000      28    178.751995  r
+AD1V3C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600      44    252.806410  r
+AD1V3T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.022400       1      7.022400  r
+AD1V3_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000       1      7.980000  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600      86    494.121619  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000     173    552.215985  r
+ADH1V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       4     15.321600  r
+ADH1V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       4     17.875200  r
+ADH1V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       2      8.937600  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      26     33.196801  
+AND2V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AND2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     100    159.599996  
+AO21BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       8     12.768000  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      60    114.912000  
+AO21V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       2      3.830400  
+AO21V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       2      8.937600  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400    1192   2663.404840  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      19     42.453601  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       8     17.875200  
+AO33V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       3      7.660800  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      18     28.727999  
+AOI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      90    114.912003  
+AOI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       8     10.214400  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      36     45.964801  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      10     22.344000  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      22     49.156801  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1993   3180.827913  
+AOI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       9     14.364000  
+AOI22V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       4     11.491200  
+AOI22V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       3     12.448800  
+AOI22V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+AOI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       6     13.406400  
+AOI33V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       5     11.172000  
+AOI33V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      11     45.645600  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      60     95.759997  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       5      4.788000  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      24     22.982400  
+BUFV2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      10      9.576000  
+BUFV3RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+BUFV4RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+BUFV5RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+BUFV8RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      14     13.406400  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     706    450.710413  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      21     13.406400  
+CLKINV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+CLKINV6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000    1557   7454.916166  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      52     33.196801  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      38     24.259201  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       7      6.703200  
+INV6SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+INV10SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      39     87.141601  
+MUX2NV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      32     81.715202  
+NAND2BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     173    220.886406  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     814    779.486398  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       2      1.915200  
+NAND2V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NAND2XBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NAND3CV4_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      61     77.884802  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     457    437.623199  
+NOR2CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      14     13.406400  
+NOR2CV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NOR2CV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+NOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+NOR2XBV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      19     24.259201  
+NOR2XBV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+OA21BV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OA32V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      57    109.166400  
+OAI2XB1V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       2      3.830400  
+OAI2XB1V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     143    182.582405  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       5      6.384000  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      47     60.009602  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       5     11.172000  
+OAI21V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       2      6.384000  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      51    113.954402  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1778   2837.687922  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      10     15.960000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200     239    457.732799  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     130    207.479994  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      80    127.679996  
+OAOI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      25     39.899999  
+OAOI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      75     95.760003  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      98    250.252807  
+XNOR3V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      20     82.992001  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     177    395.488806  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      21     46.922401  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       3      7.660800  
+XOR2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       2      8.299200  
+-----------------------------------------------------------------------------
+Total 107 references                                34485.730011
+
+****************************************
+Design: wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AC1CINV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200    1155   5898.816168  r
+AD1V2R_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.660800       2     15.321600  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000      16    102.143997  r
+AD1V3C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       4     22.982401  r
+AD1V3T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.022400       1      7.022400  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       5     28.728001  r
+AD1V4T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.022400      11     77.246399  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000      80    255.359993  r
+ADH1V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       1      4.468800  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      14     17.875201  
+AND2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+AND2V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      24     38.303999  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       7     13.406400  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     602   1345.108820  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      58    129.595202  
+AO22V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       1      3.830400  
+AO33V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       2      5.107200  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      28     44.687999  
+AOAI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+AOI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      29     37.027201  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      18     40.219201  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1029   1642.283955  
+AOI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      19     30.323999  
+AOI22V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       6      9.576000  
+AOI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+AOI33V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      13     29.047200  
+AOI33V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       2      8.299200  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       7     11.172000  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      12     11.491200  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       4      5.107200  
+BUFV8_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       4      3.830400  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     258    164.707205  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      14      8.937600  
+CLKINV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000     757   3624.516081  n
+DQV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000       5     23.940001  n
+DQV4_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200       6     30.643201  n
+DQV6_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       2     10.852800  n
+DQV8_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       4     22.982401  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      24     15.321600  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      14      8.937600  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+INV6SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+INV10SR_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      22     49.156801  
+MUX2NV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      17     43.411201  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     146    139.809600  
+NAND2CV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+NAND2CV3_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       5      7.980000  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       9      8.618400  
+NAND2V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       8     12.768000  
+NAND3CV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+NAND3CV3_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       3      6.703200  
+NAND3CV4_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       3      6.703200  
+NAND3CV6_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       2      6.384000  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      23     29.366401  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     163    156.088800  
+NOR2CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      16     30.643200  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      60     76.608002  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      18     40.219201  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     881   1406.075961  
+OAI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       4      6.384000  
+OAI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200     150    287.279999  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      26     41.495999  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      63    100.547997  
+OAOI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OAOI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+XNOR3V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      43     96.079201  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       7     15.640800  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+XOR2V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+XOR3V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       7     37.984801  
+XOR3V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  
+-----------------------------------------------------------------------------
+Total 88 references                                 16473.912190
+
+****************************************
+Design: wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AD1V2C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200    2336  11930.419540  r
+AD1V2R_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.660800       5     38.304000  r
+AD1V2T_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  6.384000      10     63.839998  r
+AD1V3C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       6     34.473601  r
+AD1V4C_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.745600       9     51.710402  r
+ADH1V2C_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000     173    552.215985  r
+ADH1V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       3     11.491200  r
+ADH1V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       8     35.750401  r
+AND2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      23     29.366401  
+AND2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+AND2V4_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+AO1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     103    164.387995  
+AO21BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       5      7.980000  
+AO21V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      60    114.912000  
+AO21V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       3      5.745600  
+AO21V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.192000       1      3.192000  
+AO22V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400    1165   2603.076040  
+AO22V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      23     51.391201  
+AO22V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      11     24.578400  
+AO22V3_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  3.830400       1      3.830400  
+AO33V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       3      7.660800  
+AOAI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      18     28.727999  
+AOI2XB1V4_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800       1      2.872800  
+AOI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      86    109.804803  
+AOI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      15     19.152001  
+AOI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      20     25.536001  
+AOI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      24     53.625601  
+AOI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       5     11.172000  
+AOI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      22     49.156801  
+AOI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    2027   3235.091911  
+AOI22V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       6      9.576000  
+AOI22V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.872800      16     45.964802  
+AOI22V6_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+AOI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      16     25.535999  
+AOI33V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       2      4.468800  
+AOI33V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      20     82.992001  
+AOI33V8_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  7.980000       1      7.980000  
+AOI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      60     95.759997  
+BUFV2RD_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       6      5.745600  
+BUFV2RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      21     20.109600  
+BUFV2_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+BUFV4RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       4      5.107200  
+BUFV4_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+BUFV5RQ_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+CLKBUFV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       5      4.788000  
+CLKINV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400     705    450.072013  
+CLKINV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      15      9.576000  
+CLKINV3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+CLKINV4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+DQV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000    1547   7407.036165  n
+DQV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.788000       3     14.364000  n
+DQV4_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.107200       6     30.643201  n
+DQV6_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  5.426400       1      5.426400  n
+INV0_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      56     35.750401  
+INV2_12TR40        scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.638400      42     26.812801  
+INV4SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       3      2.872800  
+INV6SR_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+MAJ23V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      37     82.672801  
+NAND2BV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       1      1.276800  
+NAND2CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     682    653.083198  
+NAND2V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NAND3CV0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       2      2.553600  
+NOR2BV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      60     76.608002  
+NOR2CV0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600     462    442.411199  
+NOR2CV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600      12     11.491200  
+NOR2CV2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  0.957600       1      0.957600  
+NOR2V6_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+NOR2XBV1_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      20     25.536001  
+NOR2XBV2_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+OA1B2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       3      4.788000  
+OA21BV1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       1      1.596000  
+OA21V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200       1      1.915200  
+OA32V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       1      2.234400  
+OAI2XB1V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200      57    109.166400  
+OAI21V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800     141    180.028805  
+OAI21V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800       7      8.937600  
+OAI21V2_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      45     57.456002  
+OAI21V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       9     20.109600  
+OAI21V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400       5     11.172000  
+OAI22BBV0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      51    113.954402  
+OAI22V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000    1890   3016.439917  
+OAI22V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       2      3.192000  
+OAI31V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      10     15.960000  
+OAI32V1_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.915200     239    457.732799  
+OAI211V0_12TR40    scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000     130    207.479994  
+OAOI211V0_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000      99    158.003996  
+OAOI211V1_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       6      9.576000  
+OAOI211V2_12TR40   scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.596000       7     11.172000  
+OR2V0_12TR40       scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  1.276800      75     95.760003  
+XNOR2V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600      96    245.145607  
+XNOR2V3_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600       1      4.149600  
+XNOR3V0_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.149600      20     82.992001  
+XNOR3V4_12TR40     scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  4.468800       1      4.468800  
+XOR2V0_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400     172    384.316806  
+XOR2V1_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.234400      23     51.391201  
+XOR2V2_12TR40      scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+                                  2.553600       1      2.553600  
+-----------------------------------------------------------------------------
+Total 97 references                                 34150.889193
+1

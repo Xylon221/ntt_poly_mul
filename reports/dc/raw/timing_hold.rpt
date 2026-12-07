@@ -1,0 +1,1920 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -input_pins
+        -nets
+        -max_paths 50
+        -transition_time
+        -capacitance
+Design : mont_ntt_top_tfg_r24_logic
+Version: R-2020.09-SP4
+Date   : Wed Nov 25 21:58:22 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: ss_v1p08_125c   Library: scc40nll_vhsc40_rvt_ss_v1p08_125c_basic
+Wire Load Model Mode: top
+
+  Startpoint: bf_b_reg_1_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: u_bf/b_r_reg_1_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  bf_b_reg_1_/CK (DQV2_12TR40)                                    0.1000    0.0000 #   0.0000 r
+  bf_b_reg_1_/Q (DQV2_12TR40)                                     0.0324    0.2025     0.2025 f
+  bf_b[1] (net)                                 5       0.0035              0.0000     0.2025 f
+  u_bf/b[1] (mont_butterfly_shared_WIDTH64)                                 0.0000     0.2025 f
+  u_bf/b[1] (net)                                       0.0035              0.0000     0.2025 f
+  u_bf/b_r_reg_1_/D (EDRNQV2_12TR40)                              0.0324    0.0000     0.2025 f
+  data arrival time                                                                    0.2025
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  u_bf/b_r_reg_1_/CK (EDRNQV2_12TR40)                                       0.0000     0.0500 r
+  library hold time                                                         0.0306     0.0806
+  data required time                                                                   0.0806
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0806
+  data arrival time                                                                   -0.2025
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1219
+
+
+  Startpoint: bf_a_reg_2_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: u_bf/a_r_reg_2_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  bf_a_reg_2_/CK (DQV2_12TR40)                                    0.1000    0.0000 #   0.0000 r
+  bf_a_reg_2_/Q (DQV2_12TR40)                                     0.0431    0.2097     0.2097 f
+  bf_a[2] (net)                                 5       0.0057              0.0000     0.2097 f
+  u_bf/a[2] (mont_butterfly_shared_WIDTH64)                                 0.0000     0.2097 f
+  u_bf/a[2] (net)                                       0.0057              0.0000     0.2097 f
+  u_bf/a_r_reg_2_/D (EDRNQV2_12TR40)                              0.0431    0.0000     0.2097 f
+  data arrival time                                                                    0.2097
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  u_bf/a_r_reg_2_/CK (EDRNQV2_12TR40)                                       0.0000     0.0500 r
+  library hold time                                                         0.0278     0.0778
+  data required time                                                                   0.0778
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0778
+  data arrival time                                                                   -0.2097
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1319
+
+
+  Startpoint: tw_base_step_reg_1_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/mm_b_reg_1_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  tw_base_step_reg_1_/CK (DQV0_12TR40)                            0.1000    0.0000 #   0.0000 r
+  tw_base_step_reg_1_/Q (DQV0_12TR40)                             0.0320    0.2184     0.2184 f
+  tw_base_step[1] (net)                         2       0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[1] (mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1)
+                                                                            0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[1] (net)    0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_1_/D (EDRNQV6_12TR40)
+                                                                  0.0320    0.0000     0.2184 f
+  data arrival time                                                                    0.2184
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_1_/CK (EDRNQV6_12TR40)           0.0000     0.0500 r
+  library hold time                                                         0.0343     0.0843
+  data required time                                                                   0.0843
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0843
+  data arrival time                                                                   -0.2184
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1341
+
+
+  Startpoint: tw_base_step_reg_51_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/mm_b_reg_51_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  tw_base_step_reg_51_/CK (DQV0_12TR40)                           0.1000    0.0000 #   0.0000 r
+  tw_base_step_reg_51_/Q (DQV0_12TR40)                            0.0320    0.2184     0.2184 f
+  tw_base_step[51] (net)                        2       0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[51] (mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1)
+                                                                            0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[51] (net)   0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_51_/D (EDRNQV6_12TR40)
+                                                                  0.0320    0.0000     0.2184 f
+  data arrival time                                                                    0.2184
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_51_/CK (EDRNQV6_12TR40)          0.0000     0.0500 r
+  library hold time                                                         0.0343     0.0843
+  data required time                                                                   0.0843
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0843
+  data arrival time                                                                   -0.2184
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1341
+
+
+  Startpoint: tw_base_step_reg_32_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/mm_b_reg_32_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  tw_base_step_reg_32_/CK (DQV0_12TR40)                           0.1000    0.0000 #   0.0000 r
+  tw_base_step_reg_32_/Q (DQV0_12TR40)                            0.0320    0.2184     0.2184 f
+  tw_base_step[32] (net)                        2       0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[32] (mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1)
+                                                                            0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[32] (net)   0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_32_/D (EDRNQV6_12TR40)
+                                                                  0.0320    0.0000     0.2184 f
+  data arrival time                                                                    0.2184
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_32_/CK (EDRNQV6_12TR40)          0.0000     0.0500 r
+  library hold time                                                         0.0343     0.0843
+  data required time                                                                   0.0843
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0843
+  data arrival time                                                                   -0.2184
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1341
+
+
+  Startpoint: tw_base_step_reg_48_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/mm_b_reg_48_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  tw_base_step_reg_48_/CK (DQV0_12TR40)                           0.1000    0.0000 #   0.0000 r
+  tw_base_step_reg_48_/Q (DQV0_12TR40)                            0.0320    0.2184     0.2184 f
+  tw_base_step[48] (net)                        2       0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[48] (mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1)
+                                                                            0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[48] (net)   0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_48_/D (EDRNQV6_12TR40)
+                                                                  0.0320    0.0000     0.2184 f
+  data arrival time                                                                    0.2184
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_48_/CK (EDRNQV6_12TR40)          0.0000     0.0500 r
+  library hold time                                                         0.0343     0.0843
+  data required time                                                                   0.0843
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0843
+  data arrival time                                                                   -0.2184
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1341
+
+
+  Startpoint: tw_base_step_reg_19_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/mm_b_reg_19_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  tw_base_step_reg_19_/CK (DQV0_12TR40)                           0.1000    0.0000 #   0.0000 r
+  tw_base_step_reg_19_/Q (DQV0_12TR40)                            0.0320    0.2184     0.2184 f
+  tw_base_step[19] (net)                        2       0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[19] (mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1)
+                                                                            0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/base_step[19] (net)   0.0013              0.0000     0.2184 f
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_19_/D (EDRNQV6_12TR40)
+                                                                  0.0320    0.0000     0.2184 f
+  data arrival time                                                                    0.2184
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_19_/CK (EDRNQV6_12TR40)          0.0000     0.0500 r
+  library hold time                                                         0.0343     0.0843
+  data required time                                                                   0.0843
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0843
+  data arrival time                                                                   -0.2184
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1341
+
+
+  Startpoint: tw_base_step_reg_33_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/mm_b_reg_33_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  tw_base_step_reg_33_/CK (DQV0_12TR40)                           0.1000    0.0000 #   0.0000 r
+  tw_base_step_reg_33_/Q (DQV0_12TR40)                            0.0329    0.2193     0.2193 f
+  tw_base_step[33] (net)                        2       0.0014              0.0000     0.2193 f
+  g_dedicated_online_twiddle_u_tw/base_step[33] (mont_twiddle_gen_WIDTH64_ENABLE_ACTIVITY_GATING1)
+                                                                            0.0000     0.2193 f
+  g_dedicated_online_twiddle_u_tw/base_step[33] (net)   0.0014              0.0000     0.2193 f
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_33_/D (EDRNQV6_12TR40)
+                                                                  0.0329    0.0000     0.2193 f
+  data arrival time                                                                    0.2193
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/mm_b_reg_33_/CK (EDRNQV6_12TR40)          0.0000     0.0500 r
+  library hold time                                                         0.0341     0.0841
+  data required time                                                                   0.0841
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0841
+  data arrival time                                                                   -0.2193
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1352
+
+
+  Startpoint: bf_mode_reg
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: u_bf/mode_r_reg
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  bf_mode_reg/CK (DQV0_12TR40)                                    0.1000    0.0000 #   0.0000 r
+  bf_mode_reg/Q (DQV0_12TR40)                                     0.0343    0.2204     0.2204 f
+  bf_mode (net)                                 2       0.0015              0.0000     0.2204 f
+  u_bf/mode (mont_butterfly_shared_WIDTH64)                                 0.0000     0.2204 f
+  u_bf/mode (net)                                       0.0015              0.0000     0.2204 f
+  u_bf/mode_r_reg/D (EDRNQV6_12TR40)                              0.0343    0.0000     0.2204 f
+  data arrival time                                                                    0.2204
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  u_bf/mode_r_reg/CK (EDRNQV6_12TR40)                                       0.0000     0.0500 r
+  library hold time                                                         0.0338     0.0838
+  data required time                                                                   0.0838
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0838
+  data arrival time                                                                   -0.2204
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_104_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__40_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_104_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_104_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[104] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[104] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[104] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__40_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__40_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_103_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__39_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_103_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_103_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[103] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[103] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[103] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__39_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__39_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_102_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__38_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_102_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_102_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[102] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[102] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[102] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__38_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__38_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_101_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__37_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_101_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_101_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[101] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[101] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[101] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__37_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__37_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_100_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__36_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_100_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_100_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[100] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[100] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[100] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__36_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__36_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_99_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__35_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_99_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_99_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[99] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[99] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[99] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__35_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__35_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_98_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__34_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_98_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_98_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[98] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[98] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[98] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__34_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__34_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_97_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__33_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_97_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_97_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[97] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[97] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[97] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__33_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__33_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_96_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__32_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_96_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_96_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[96] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[96] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[96] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__32_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__32_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_95_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__31_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_95_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_95_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[95] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[95] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[95] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__31_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__31_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_94_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__30_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_94_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_94_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[94] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[94] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[94] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__30_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__30_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_93_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__29_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_93_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_93_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[93] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[93] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[93] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__29_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__29_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_92_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__28_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_92_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_92_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[92] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[92] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[92] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__28_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__28_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_91_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__27_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_91_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_91_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[91] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[91] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[91] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__27_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__27_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_90_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__26_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_90_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_90_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[90] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[90] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[90] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__26_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__26_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_89_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__25_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_89_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_89_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[89] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[89] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[89] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__25_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__25_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_88_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__24_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_88_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_88_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[88] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[88] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[88] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__24_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__24_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_87_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__23_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_87_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_87_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[87] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[87] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[87] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__23_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__23_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_86_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__22_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_86_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_86_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[86] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[86] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[86] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__22_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__22_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_85_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__21_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_85_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_85_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[85] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[85] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[85] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__21_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__21_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_84_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__20_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_84_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_84_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[84] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[84] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[84] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__20_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__20_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_83_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__19_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_83_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_83_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[83] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[83] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[83] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__19_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__19_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_82_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__18_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_82_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_82_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[82] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[82] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[82] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__18_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__18_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_81_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__17_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_81_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_81_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[81] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[81] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[81] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__17_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__17_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_80_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__16_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_80_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_80_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[80] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[80] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[80] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__16_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__16_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_79_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__15_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_79_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_79_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[79] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[79] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[79] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__15_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__15_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_78_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__14_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_78_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_78_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[78] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[78] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[78] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__14_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__14_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_77_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__13_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_77_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_77_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[77] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[77] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[77] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__13_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__13_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_76_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__12_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_76_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_76_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[76] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[76] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[76] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__12_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__12_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_75_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__11_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_75_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_75_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[75] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[75] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[75] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__11_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__11_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_74_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__10_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_74_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_74_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[74] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[74] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[74] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__10_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__10_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_73_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__9_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_73_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_73_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[73] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[73] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[73] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__9_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__9_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_72_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__8_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_72_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_72_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[72] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[72] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[72] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__8_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__8_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_71_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__7_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_71_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_71_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[71] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[71] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[71] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__7_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__7_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_70_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__6_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_70_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_70_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[70] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[70] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[70] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__6_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__6_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_69_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__5_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_69_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_69_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[69] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[69] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[69] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__5_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__5_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_68_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__4_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_68_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_68_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[68] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[68] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[68] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__4_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__4_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_67_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__3_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_67_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_67_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[67] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[67] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[67] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__3_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__3_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_66_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__2_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_66_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_66_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[66] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[66] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[66] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__2_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__2_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_65_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__1_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_65_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_65_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[65] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[65] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[65] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__1_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__1_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+  Startpoint: g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_64_
+              (rising edge-triggered flip-flop clocked by core_clk)
+  Endpoint: g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__0_
+            (rising edge-triggered flip-flop clocked by core_clk)
+  Path Group: core_clk
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_64_/CK (DQV0_12TR40)
+                                                                  0.1000    0.0000 #   0.0000 r
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/g_u64_product_r_reg_64_/Q (DQV0_12TR40)
+                                                                  0.0341    0.2203     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[64] (net)
+                                                2       0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/u_mul_t/result[64] (wide_mult_pipe_WIDTH64_ENABLE_ACTIVITY_GATING1_2)
+                                                                            0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_product[64] (net)
+                                                        0.0015              0.0000     0.2203 f
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__0_/D (DRNQV0_12TR40)
+                                                                  0.0341    0.0000     0.2203 f
+  data arrival time                                                                    0.2203
+
+  clock core_clk (rise edge)                                                0.0000     0.0000
+  clock network delay (ideal)                                               0.0000     0.0000
+  clock uncertainty                                                         0.0500     0.0500
+  g_dedicated_online_twiddle_u_tw/u_mm/t_hi_m_reg_0__0_/CK (DRNQV0_12TR40)
+                                                                            0.0000     0.0500 r
+  library hold time                                                         0.0336     0.0836
+  data required time                                                                   0.0836
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                   0.0836
+  data arrival time                                                                   -0.2203
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.1367
+
+
+1
